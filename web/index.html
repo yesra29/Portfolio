@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yesra Fatima, Flutter Developer</title>
+  <meta name="description" content="Yesra Fatima is a Flutter developer in Bengaluru. She builds mobile apps at Connct and is Mobile Lead and Co-organizer at Flutter Kanpur.">
+  <meta name="theme-color" content="#FFB9B0">
+  <meta property="og:title" content="Yesra Fatima, Flutter Developer">
+  <meta property="og:description" content="Mobile apps built with Flutter, and the developer community around them.">
+  <meta property="og:url" content="https://yesra.me">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #FFB9B0; }
+    #loading { position: fixed; inset: 0; display: grid; place-items: center; }
+    #loading i { width: 56px; height: 56px; background: #12343B;
+      clip-path: polygon(0 0, 70% 0, 100% 30%, 100% 100%, 30% 100%, 0 70%);
+      animation: turn 1.2s cubic-bezier(.7,0,.3,1) infinite; }
+    @keyframes turn { to { transform: rotate(180deg); } }
+    @media (prefers-reduced-motion: reduce) { #loading i { animation: none; } }
+  </style>
+</head>
+<body>
+  <div id="loading" role="status" aria-label="Loading"><i></i></div>
+  <noscript>
+    Yesra Fatima, Flutter Developer. This site needs JavaScript.
+    You can still reach me on <a href="https://www.linkedin.com/in/yesra-fatima">LinkedIn</a>
+    or <a href="https://github.com/yesra29">GitHub</a>.
+  </noscript>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      document.getElementById('loading').remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
