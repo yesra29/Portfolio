@@ -25,6 +25,8 @@ Run the tests with `flutter test`.
 
 ## Publishing
 
-Pushing to `main` tests, builds and publishes the site to GitHub Pages. In the repo settings, **Pages > Source** must be set to **GitHub Actions**.
+Every push is tested and built, but nothing goes live by itself. To publish to GitHub Pages, open **Actions > Site > Run workflow** on `main`.
+
+For any other host, run `flutter build web --release` and upload `build/web`.
 
 Fonts are Saira Extra Condensed and Barlow, both under the SIL Open Font License. This is a fan-made theme and isn't affiliated with Riot Games.

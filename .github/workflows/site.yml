@@ -26,9 +26,9 @@ jobs:
         with:
           path: build/web
 
-  # Only main goes live, so other branches are checked but never published.
+  # Publishes to GitHub Pages only when started by hand from the Actions tab.
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     permissions:
