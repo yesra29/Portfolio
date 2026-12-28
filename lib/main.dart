@@ -19,7 +19,7 @@ class PortfolioApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return LoadoutScope(
       child: MaterialApp(
-        title: 'Yesra Fatima, Flutter Developer',
+        title: 'Yesra Fatima',
         debugShowCheckedModeBanner: false,
         theme: ThemeData(
           fontFamily: bodyFont,
