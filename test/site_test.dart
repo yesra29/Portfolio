@@ -78,7 +78,7 @@ void main() {
     await _open(tester, const Size(1280, 720));
     for (final (key, caption) in [
       (LogicalKeyboardKey.keyQ, 'The card scanner I built'),
-      (LogicalKeyboardKey.keyE, 'Phone book import'),
+      (LogicalKeyboardKey.keyE, 'brings your device contacts straight'),
       (LogicalKeyboardKey.keyX, 'Valozone, my wallpaper app'),
     ]) {
       await tester.sendKeyEvent(key);
